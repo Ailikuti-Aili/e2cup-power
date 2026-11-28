@@ -1,1 +1,1 @@
-# e2cup-powe
+# e2cup-power
